@@ -110,7 +110,7 @@ Install the following:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone ttps://github.com/TanishkaJanapure/smart-canteen-management-system.git
 cd smart-canteen
 ```
 
